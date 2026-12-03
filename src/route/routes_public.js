@@ -117,7 +117,7 @@ async function sendMailEncaezado(order,documento,tipo,consolidado) {
 
   const tipoNum = Number(tipo);
   const consolidate = Number(consolidado);
-  let correosFunc = ''
+  let correosFunc = '';
   let correosProveedor = '';
 
 
